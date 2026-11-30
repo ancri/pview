@@ -1,14 +1,16 @@
 # pview
 
-Look at plot images in a browser, driven from the terminal. File list on the left, one
-image on the right, mouse wheel to zoom at the pointer, drag to pan. The list refreshes
-itself, so plots from a run that just finished show up on their own.
+View plots from the server you're ssh'd into, right in your local browser. Run `pview` in
+the folder that has them, or press one tmux key, and the page in your browser switches to
+them: file list on the left, one image on the right, mouse wheel to zoom at the pointer,
+drag to pan. The list refreshes itself, so plots from a run that just finished show up on
+their own.
 
-It is for the case where you generate images on a machine you are ssh'd into — matplotlib
-output, rendered reports, screenshots — and want to flip through them without leaving the
-keyboard, and without fighting the limits of drawing images inside a terminal multiplexer.
-The server runs where the files are and listens on 127.0.0.1 only; you reach it through an
-ssh port forward, so nothing is exposed to other machines.
+There are no files to copy back, no X11 window to forward, and none of the limits of
+drawing images inside a terminal multiplexer. It works for any image — matplotlib output,
+rendered reports, screenshots — and lets you flip through them without leaving the
+keyboard. The server runs where the files are and listens on 127.0.0.1 only; you reach it
+through an ssh port forward, so nothing is exposed to other machines.
 
 ![pview](docs/screenshot.png)
 

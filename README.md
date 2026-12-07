@@ -12,7 +12,7 @@ rendered reports, screenshots — and lets you flip through them without leaving
 keyboard. The server runs where the files are and listens on 127.0.0.1 only; you reach it
 through an ssh port forward, so nothing is exposed to other machines.
 
-![pview](docs/screenshot.png)
+![pview demo](docs/demo.gif)
 
 - Python 3 standard library only. No packages, no build step, no JavaScript dependencies.
 - One key in tmux points it at the pane you are working in and pins the image paths that
